@@ -1,0 +1,21 @@
+codigo_produto,descricao,quantidade_sistema,local_estoque
+SKU0001,"Parafuso Aço 10mm",500,A1
+SKU0002,"Porca Aço 10mm",480,A1
+SKU0003,"Arruela 10mm",450,A1
+SKU0004,"Cabo Elétrico 2,5mm",300,B2
+SKU0005,"Cabo Elétrico 4mm",250,B2
+SKU0006,"Conector Elétrico",200,B2
+SKU0007,"Disjuntor 20A",150,C3
+SKU0008,"Disjuntor 32A",120,C3
+SKU0009,"Lâmpada LED 9W",400,D4
+SKU0010,"Lâmpada LED 12W",350,D4
+SKU0011,"Caixa de Passagem",180,E5
+SKU0012,"Tomada 10A",260,E5
+SKU0013,"Tomada 20A",220,E5
+SKU0014,"Interruptor Simples",310,F6
+SKU0015,"Interruptor Duplo",190,F6
+SKU0016,"Canaleta PVC",275,G7
+SKU0017,"Eletroduto PVC",160,G7
+SKU0018,"Fita Isolante",600,H8
+SKU0019,"Sensor de Presença",90,I9
+SKU0020,"Quadro Elétrico",75,J10
